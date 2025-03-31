@@ -6,8 +6,8 @@
 
 Antes de comenzar, asegúrate de tener lo siguiente:
 
-* [Git](https://git-scm.com/) instalado en tu sistema.
-* Una cuenta en [GitHub](https://github.com/).
+* [[Git](https://git-scm.com/)](https://git-scm.com/) instalado en tu sistema.
+* Una cuenta en [[GitHub](https://github.com/)](https://github.com/).
 * Acceso al repositorio del proyecto.
 * Node.js y npm.
 
@@ -16,13 +16,13 @@ Antes de comenzar, asegúrate de tener lo siguiente:
 Para obtener una copia local del proyecto, usa el siguiente comando:
 
  ```
- git clone https://github.com/valeae/EcoStock.git
+ git clone https://github.com/valeae/eco-stock.git
  ```
 
 Luego, accede al directorio del proyecto:
 
  ```
- cd EcoStock
+ cd eco-stock
  ```
 
 ## 🔧 Configurar el Entorno de Desarrollo
@@ -36,7 +36,7 @@ Luego, accede al directorio del proyecto:
     npm run dev
     ```
 ## 🌿 Creación de una Rama
-- La rama principal es `master`
+- La rama principal es `main`
 - Para cada nueva funcionalidad, crear una rama con el formato `feature/nombre-funcionalidad`
 - Para correcciones, usar el formato `fix/descripcion-correccion`
 
@@ -50,7 +50,7 @@ Ejemplo:
 
 ## ✍️ Commits Semánticos
 
-Sigue el formato de [Conventional Commits](https://www.conventionalcommits.org/)
+Sigue el formato de [[Conventional Commits](https://www.conventionalcommits.org/)](https://www.conventionalcommits.org/)
 
 ```
 git commit -m "feat(auth): add login functionality using JWT"
@@ -77,14 +77,14 @@ git commit -m "fix(ui): correct button alignment on mobile"
   git rebase main
 ```
 
-## 🔀 Crear un Pull Request
+## 🖀 Crear un Pull Request
 Sube tus cambios al repositorio remoto:
 
- `
+ ```
  git push origin tu-rama
-`
+ ```
 
-Ve a GitHub y abre un Pull Request (PR) hacia master.
+Ve a GitHub y abre un Pull Request (PR) hacia `main`.
 
 Asegúrate de:
 * Usar un título semántico.
@@ -98,7 +98,7 @@ El equipo revisará tu PR y podrá hacer comentarios o sugerencias. Una vez apro
 * Se hará el merge a la rama principal.
 * Se podría solicitar que hagas cambios antes de aprobar.
 
-## 📜 Licencia
+## 📝 Licencia
 
 Al contribuir, aceptas que tu código se distribuya bajo los términos del proyecto.
 
