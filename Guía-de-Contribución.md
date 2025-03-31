@@ -6,8 +6,8 @@
 
 Antes de comenzar, asegúrate de tener lo siguiente:
 
-* [[Git](https://git-scm.com/)](https://git-scm.com/) instalado en tu sistema.
-* Una cuenta en [[GitHub](https://github.com/)](https://github.com/).
+* [Git](https://git-scm.com/) instalado en tu sistema.
+* Una cuenta en [GitHub](https://github.com/).
 * Acceso al repositorio del proyecto.
 * Node.js y npm.
 
@@ -26,8 +26,10 @@ Luego, accede al directorio del proyecto:
  ```
 
 ## 🔧 Configurar el Entorno de Desarrollo
+### Frontend
 * Instala las dependencias necesarias:
     ```
+    cd eco-stock-frontend
     npm install
     ```
 * Configura las variables de entorno.
@@ -35,9 +37,27 @@ Luego, accede al directorio del proyecto:
     ```
     npm run dev
     ```
+### Backend
+* Crea y activa un entorno virtual:
+    ```
+    cd eco-stock-backend
+    python -m venv venv
+    source venv/bin/activate  # En Linux/Mac
+    venv\Scripts\activate  # En Windows 
+    ```
+* Instala las dependencias necesarias:
+    ```
+    pip install -r requirements.txt
+    ```
+* Configura las variables de entorno.
+* Ejecuta el servidor:
+   ```
+   python manage.py runserver
+   ```
+
 ## 🌿 Creación de una Rama
-- La rama principal es `main`
-- Para cada nueva funcionalidad, crear una rama con el formato `feature/nombre-funcionalidad`
+- La rama principal es master, pero la rama de desarrollo actualizada es develop.
+- Para cada nueva funcionalidad, crear una rama basada en develop con el formato feature/nombre-funcionalidad.
 - Para correcciones, usar el formato `fix/descripcion-correccion`
 
 Siempre trabaja en una rama separada. Usa la siguiente convención para nombrarla:
@@ -50,8 +70,7 @@ Ejemplo:
 
 ## ✍️ Commits Semánticos
 
-Sigue el formato de [[Conventional Commits](https://www.conventionalcommits.org/)](https://www.conventionalcommits.org/)
-
+Sigue el formato de [Conventional Commits](https://www.conventionalcommits.org/)
 ```
 git commit -m "feat(auth): add login functionality using JWT"
 git commit -m "fix(ui): correct button alignment on mobile"
@@ -84,7 +103,7 @@ Sube tus cambios al repositorio remoto:
  git push origin tu-rama
  ```
 
-Ve a GitHub y abre un Pull Request (PR) hacia `main`.
+Ve a GitHub y abre un Pull Request (PR) hacia `develop`.
 
 Asegúrate de:
 * Usar un título semántico.
