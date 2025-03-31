@@ -1,1 +1,36 @@
-Welcome to the eco-stock wiki!
+# 🐮 Sistema de Gestión para Tiendas Agrícolas 🐖
+
+## 📃 Descripción
+Este sistema está diseñado para optimizar la gestión de tiendas agrícolas, permitiendo el registro, actualización y seguimiento de productos, categorías, proveedores, control de stock y generación de reportes detallados.
+
+## 🎯 Objetivos
+- Mejorar la eficiencia en los procesos de gestión de inventario
+- Facilitar el seguimiento de productos y proveedores
+- Automatizar la generación de reportes
+- Optimizar el control de stock
+
+## Alcance
+El sistema abarca todas las actividades relacionadas con la gestión de inventarios en tiendas de insumos agrícolas. Se diseñará con:
+- Una interfaz intuitiva para usuarios con conocimientos básicos de informática.
+- Funcionalidades para el registro y seguimiento de productos.
+- Administración de proveedores.
+- Generación de reportes detallados sobre el inventario.
+
+## Definiciones, Acrónimos y Abreviaturas
+- Inventario: Lista detallada de todos los productos disponibles en la tienda.
+- Productos Agrícolas: Productos usados en la agricultura, como semillas, fertilizantes y pesticidas.
+- SRS: Especificación de Requisitos de Software (Software Requirements Specification).
+
+## Referencias
+- IEEE Std 830-1998: "Práctica recomendada por el IEEE para las especificaciones de requisitos de software".
+
+Documentación de normativas agrícolas:
+- Resolución 698 del 2011
+- Resolución 3759 del 2003
+- Resolución 68370 del 2020, artículo 30
+
+## 💪 Equipo
+- Nasly Castañeda - Frontend
+- Valentina Aguirre - Frontend
+- Emanuel Palacio - Backend
+- Juan Pablo Alzate - Backend
