@@ -9,7 +9,7 @@
 $ npm install
 ```
 
-### Scripts
+### 📜Scripts
 
 ```bash
 # Modo desarrollo (hot reload)
@@ -23,7 +23,7 @@ $ npm run start:prod
 
 ```
 
-## Estructura del Proyecto
+## 🧩Estructura del Proyecto
 
 ```
 ECOSTOCK/
