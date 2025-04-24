@@ -7,6 +7,10 @@ El sistema sigue una arquitectura cliente-servidor con frontend y backend separa
 
 ## Diagrama de arquitectura
 ### Diagrama de clases
+![image](https://github.com/user-attachments/assets/a8fd96ad-da5f-4f77-a555-41f2d1011868)
+
+
+
 ### Diagrama de entidad-relación (ERD)
 
 ## Estructura del repositorio
