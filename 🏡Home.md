@@ -1,4 +1,6 @@
+## Proyecto EcoStock
 # 🐮 Sistema de Gestión para Tiendas Agrícolas 🐖
+**EcoStock** es un sistema de gestión de insumos agrícolas desarrollado para tiendas especializadas en el sector agropecuario. Permite registrar, actualizar y dar seguimiento a productos, categorías, proveedores y niveles de inventario, optimizando así los procesos operativos.
 
 ## 📃 Descripción
 Este sistema está diseñado para optimizar la gestión de tiendas agrícolas, permitiendo el registro, actualización y seguimiento de productos, categorías, proveedores, control de stock y generación de reportes detallados.
