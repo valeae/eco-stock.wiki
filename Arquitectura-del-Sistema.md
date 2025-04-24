@@ -13,8 +13,6 @@ El sistema sigue una arquitectura cliente-servidor con frontend y backend separa
 ### Diagrama de entidad-relación (ERD)
 ![image](https://github.com/user-attachments/assets/aa836084-562f-4a81-932e-f1c0b839b4f5)
 
-## Estructura del repositorio
-
 ## 📂 Tecnologías utilizadas
 ### 🔧 Frontend
 - **HTML5** y **CSS3**: para estructurar y estilizar la interfaz.
