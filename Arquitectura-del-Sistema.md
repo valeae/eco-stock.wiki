@@ -12,6 +12,7 @@ El sistema EcoStock se estructura en una arquitectura de tipo cliente-servidor d
 2. **Capa lógica (Backend)**: Servidor Node.js con Express, encargado de manejar las peticiones del cliente, procesar la lógica de negocio y comunicarse con la base de datos.
 3. **Capa de datos (Base de datos)**: MySQL almacena la información estructurada del sistema (usuarios, insumos, proveedores, inventario, etc.).
 Esta arquitectura permite una separación clara de responsabilidades, facilita el mantenimiento, y permite escalar el sistema fácilmente.
+
 # imagen del diagrama de arquitectura
 
 ### Diagrama de clases
