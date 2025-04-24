@@ -3,6 +3,9 @@
 ## 📃 Descripción
 Este sistema está diseñado para optimizar la gestión de tiendas agrícolas, permitiendo el registro, actualización y seguimiento de productos, categorías, proveedores, control de stock y generación de reportes detallados.
 
+## Propósito
+El documento de requisitos del sistema EcoStock establece una base sólida para el desarrollo de una solución eficiente y especializada en la gestión de insumos agrícolas. Al definir claramente sus funcionalidades y objetivos, se garantiza una herramienta práctica tanto para desarrolladores como para usuarios finales, enfocada en optimizar los procesos operativos y facilitar la toma de decisiones en tiendas agrícolas.
+
 ## 🎯 Objetivos
 - Mejorar la eficiencia en los procesos de gestión de inventario
 - Facilitar el seguimiento de productos y proveedores
