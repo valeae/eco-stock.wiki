@@ -26,7 +26,7 @@ Luego, accede al directorio del proyecto:
  ```
 
 ## 🔧 Configurar el Entorno de Desarrollo
-### Frontend
+### 🎨Frontend
 * Instala las dependencias necesarias:
     ```
     cd eco-stock-frontend
@@ -37,7 +37,7 @@ Luego, accede al directorio del proyecto:
     ```
     npm run dev
     ```
-### Backend
+### ⚙️Backend
 * Crea y activa un entorno virtual:
     ```
     cd eco-stock-backend
@@ -76,7 +76,7 @@ git commit -m "feat(auth): add login functionality using JWT"
 git commit -m "fix(ui): correct button alignment on mobile"
 ```
 
-### Tipos de commits
+### 📝Tipos de commits
 
 - **feat**: Nueva funcionalidad.
 - **fix**: Corrección de errores.
