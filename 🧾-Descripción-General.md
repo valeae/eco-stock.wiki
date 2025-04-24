@@ -29,8 +29,8 @@ EcoStock es una aplicación web diseñada para integrarse con los sistemas actua
 - Escalabilidad para gestionar más usuarios y datos.
 - Integración con otros sistemas empresariales para aumentar eficiencia.
 
-# 🌐 Interfaces Externas
 
+# 🌐 Interfaces Externas
 ## 🖥️Interfaz de Usuario
 - **Descripción**: Intuitiva, accesible desde navegadores modernos.
 - **Verificable**: Debe superar pruebas de usabilidad y accesibilidad.
