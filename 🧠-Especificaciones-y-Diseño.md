@@ -15,7 +15,7 @@
 ![image](https://github.com/user-attachments/assets/ae0b7bd4-7475-432b-b052-401a8b302a2c)
 
 
-#  Diagramas de flujo
+#  Diagrama de flujo
 1. Gestión de usuario
 ![image](https://github.com/user-attachments/assets/2ca3c5ec-ca8a-453e-8bbc-76229cfce95b)
 
