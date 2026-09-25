@@ -34,13 +34,13 @@ El sistema abarca todas las actividades relacionadas con la gestión de inventar
 ## 📑Referencias
 - IEEE Std 830-1998: "Práctica recomendada por el IEEE para las especificaciones de requisitos de software".
 
-##📜Documentación de normativas agrícolas:
+## 📜Documentación de normativas agrícolas:
 - Resolución 698 del 2011
 - Resolución 3759 del 2003
 - Resolución 68370 del 2020, artículo 30
 
 ## 💪 Equipo
-- Nasly Castañeda - Frontend
 - Valentina Aguirre - Frontend
+- Nasly Castañeda - Frontend
 - Emanuel Palacio - Backend
 - Juan Pablo Alzate - Backend
